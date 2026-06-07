@@ -1,0 +1,144 @@
+:root{
+    --White: hsl(0, 0%, 100%);
+--Stone-100: hsl(30, 54%, 90%);
+--Stone-150: hsl(30, 18%, 87%);
+--Stone-600: hsl(30, 10%, 34%);
+--Stone-900: hsl(24, 5%, 18%);
+--Brown-800: hsl(14, 45%, 36%);
+--Rose-800: hsl(332, 51%, 32%);
+--Rose-50: hsl(330, 100%, 98%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Outfit";
+    background-color: var(--Stone-100);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+}
+.container{
+    background-color: var(--White);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    max-width: 50%;
+    padding: 40px;
+    margin: 100px;
+    border-radius: 1em;
+    box-sizing: border-box;
+    gap:1em;
+}
+.img{
+    border-radius: 1em;
+    margin-bottom: 20px;
+}
+.foodName{
+    font-family: "Young serif";
+    font-size: 36px;
+    font-weight: 400;
+    color: var(--Stone-900);
+}
+.desc{
+    color: var(--Stone-600);
+    margin: 10px 0px;
+}
+.preparation{
+    background-color: var(--Rose-50);
+    padding:20px;
+    border-radius: 1em;
+    margin: 10px 0px;
+    
+}
+.preparation h3{
+    color: var(--Rose-800);
+    gap:0.5em;
+}
+ul{  
+    padding: 5px ;
+    color: var(--Stone-600); 
+    list-style-position: inside;
+}
+ul li{
+    padding:5px 0px;
+}
+span{
+
+    font-weight: 600;
+}
+.ingredients{
+    border-bottom: 1px solid var(--Stone-150);
+    padding: 20px 0px;
+    
+}
+h2{
+    font-family: " Young serif";
+    color: var(--Brown-800);
+    font-size: 32px;
+}
+.instructions{
+    border-bottom: 1px solid var(--Stone-150);
+    padding: 20px 0px;
+}
+ol{
+    padding: 20px;
+    color: var(--Stone-600);
+}
+ol li{
+    padding: 5px 0px;
+}
+.tableDesc{
+    padding: 20px 0px;
+    color: var(--Stone-600);
+}
+table{
+    width: 100%;
+}
+td {
+    border-bottom: 1px solid var(--Stone-150);
+    padding: 10px 30px;
+}
+.table2{
+    color: var(--Brown-800);
+    font-weight: 600;
+}
+@media screen and (max-width:480px){
+    .mediaView{
+        padding:20px;
+      
+    }
+    .container{
+        padding:0;
+        margin:0;
+        min-width: 100%;
+        border-radius: 0;
+    }
+    .img{
+        border-radius: 0;
+        padding: 0;
+        max-width:100%;
+    }
+}
+@media screen and (min-width:481px) and (max-width:999px){
+    .container{
+        padding:0;
+        border-radius: 0;
+    }
+    .img{
+        border-radius: 0;
+        padding: 0;
+        max-width:100%;
+    }
+    .mediaView{
+        padding:20px;
+      
+    }
+}
